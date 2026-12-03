@@ -1,6 +1,8 @@
 name: ao-probe
 on:
   pull_request:
+  push:
+    branches: ['orchestrator/pr-live-repro/probe-pr-cycle']
 permissions:
   contents: read
 jobs:
