@@ -1,0 +1,17 @@
+name: ao-probe
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  quick:
+    strategy:
+      matrix:
+        n: [1, 2, 3, 4, 5]
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "probe quick ${{ matrix.n }}"
+  slow:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 150
