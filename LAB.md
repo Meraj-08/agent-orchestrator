@@ -1,3 +1,3 @@
 Lab fixture for AO screenshots.
-line two
+line two changed
 line three
